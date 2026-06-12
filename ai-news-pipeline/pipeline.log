@@ -1,0 +1,295 @@
+2026-06-05 15:29:43 [INFO] __main__: AI 资讯 Pipeline 启动
+2026-06-05 15:29:43 [INFO] __main__: ============================================================
+2026-06-05 15:29:43 [INFO] __main__: AI 资讯 Pipeline 开始执行 - 2026-06-05T15:29:43.596467
+2026-06-05 15:29:43 [ERROR] fetch_news: NEWS_API_KEY 未配置，请在 .env 文件中设置有效的 API Key
+2026-06-05 15:29:43 [ERROR] __main__: 配置错误: NEWS_API_KEY 未配置
+2026-06-05 15:29:43 [INFO] __main__: ============================================================
+2026-06-05 15:31:20 [INFO] __main__: AI 资讯 Pipeline 启动
+2026-06-05 15:31:20 [INFO] __main__: ============================================================
+2026-06-05 15:31:20 [INFO] __main__: AI 资讯 Pipeline 开始执行 - 2026-06-05T15:31:20.533213
+2026-06-05 15:31:21 [INFO] fetch_news: 成功拉取 48 篇新闻
+2026-06-05 15:31:22 [INFO] process_news: [1/48] 已处理: 微软发布可穿戴AI徽章
+2026-06-05 15:31:24 [INFO] process_news: [2/48] 已处理: 英伟达发布Cosmos VLM 0.4.1版
+2026-06-05 15:31:26 [INFO] process_news: [3/48] 已处理: 苹果WWDC26将推出全新Siri聊天机器人
+2026-06-05 15:31:27 [INFO] process_news: [4/48] 已处理: 达芬奇发布21.0正式版
+2026-06-05 15:31:28 [INFO] process_news: [5/48] 已处理: 柔性PCB市场规模2035年将达883亿美元
+2026-06-05 15:31:30 [INFO] process_news: [6/48] 已处理: DaltonTx发布AI药物发现平台并宣布合作
+2026-06-05 15:31:31 [INFO] process_news: [7/48] 已处理: 2026承包商费率报告：AI技能驱动增长
+2026-06-05 15:31:33 [INFO] process_news: [8/48] 已处理: axmp AI代理核心发布1.2.0rc16
+2026-06-05 15:31:34 [INFO] process_news: [9/48] 已处理: Seektalent 0.6.15发布
+2026-06-05 15:31:36 [INFO] process_news: [10/48] 已处理: 数字借贷平台如何安全快速扩张
+2026-06-05 15:31:37 [INFO] process_news: [11/48] 已处理: Dipeen 0.3.1发布
+2026-06-05 15:31:38 [INFO] process_news: [12/48] 已处理: Sarvam发布印地语AI MCP服务器
+2026-06-05 15:31:40 [INFO] process_news: [13/48] 已处理: 工具连接器0.3.13发布
+2026-06-05 15:31:41 [INFO] process_news: [14/48] 已处理: CyberSentriq任命CEO加速MSP布局
+2026-06-05 15:31:43 [INFO] process_news: [15/48] 已处理: 台积电CEO：AI芯片供不应求将持续数年
+2026-06-05 15:31:44 [INFO] process_news: [16/48] 已处理: 凌华科技加速机器人与边缘AI布局
+2026-06-05 15:31:46 [INFO] process_news: [17/48] 已处理: ClawMetry 0.12.439发布
+2026-06-05 15:31:47 [INFO] process_news: [18/48] 已处理: Amazfit T-Rex 3手表降价15%
+2026-06-05 15:31:49 [INFO] process_news: [19/48] 已处理: ASIP与SporTech合作支持体育人才
+2026-06-05 15:31:51 [INFO] process_news: [20/48] 已处理: 是否应重新将大麻定为犯罪
+2026-06-05 15:31:52 [INFO] process_news: [21/48] 已处理: Nayara完成Vadinar炼厂检修
+2026-06-05 15:31:54 [INFO] process_news: [22/48] 已处理: Qd-Evolve 0.1.13发布
+2026-06-05 15:31:55 [INFO] process_news: [23/48] 已处理: Pipecat对话流程管理工具更新
+2026-06-05 15:31:57 [INFO] process_news: [24/48] 已处理: TrustNotch防篡改审计日志MCP服务器发布
+2026-06-05 15:31:59 [INFO] process_news: [25/48] 已处理: AI安全CLI工具0.7.5发布
+2026-06-05 15:32:01 [INFO] process_news: [26/48] 已处理: AI聊天中粗暴打断用户引心理隐忧
+2026-06-05 15:32:02 [INFO] process_news: [27/48] 已处理: 8传感器智能秤实时追踪45项健康指标
+2026-06-05 15:32:04 [INFO] process_news: [28/48] 已处理: eGifter Shield推出AI辅助礼品卡监控
+2026-06-05 15:32:05 [INFO] process_news: [29/48] 已处理: 美台签署无人机合作备忘录
+2026-06-05 15:32:07 [INFO] process_news: [30/48] 已处理: 星充在SNEC 2026发布新一代能源方案
+2026-06-05 15:32:08 [INFO] process_news: [31/48] 已处理: Nayara完成Vadinar炼油厂检修
+2026-06-05 15:32:10 [INFO] process_news: [32/48] 已处理: 免费模型可制造自我复制的电脑蠕虫
+2026-06-05 15:32:11 [INFO] process_news: [33/48] 已处理: AI新品发布覆盖芯片与企服
+2026-06-05 15:32:13 [INFO] process_news: [34/48] 已处理: 新版AI驱动开发工具发布
+2026-06-05 15:32:14 [INFO] process_news: [35/48] 已处理: 2026图书馆系统简报
+2026-06-05 15:32:16 [INFO] process_news: [36/48] 已处理: AI自主解决组合几何难题
+2026-06-05 15:32:17 [INFO] process_news: [37/48] 已处理: Veeva峰会展示Falcon与智能生物医药愿景
+2026-06-05 15:32:19 [INFO] process_news: [38/48] 已处理: Innovapptive在Seeq大会展示工业AI新阶段
+2026-06-05 15:32:20 [INFO] process_news: [39/48] 已处理: Workday CTO谈客户转供应商经验
+2026-06-05 15:32:21 [INFO] process_news: [40/48] 已处理: 风投合伙人加盟AI初创公司任执行主席
+2026-06-05 15:32:23 [INFO] process_news: [41/48] 已处理: Together基金合伙人出任被投公司董事长
+2026-06-05 15:32:24 [INFO] process_news: [42/48] 已处理: SeekTalent 0.6.14发布
+2026-06-05 15:32:25 [INFO] process_news: [43/48] 已处理: Kodesage获660万美元种子轮融资
+2026-06-05 15:32:27 [INFO] process_news: [44/48] 已处理: Blackmagic发布Fusion Studio 21.0
+2026-06-05 15:32:28 [INFO] process_news: [45/48] 已处理: 大学真能提升学生福祉吗
+2026-06-05 15:32:30 [INFO] process_news: [46/48] 已处理: 欧盟发布全栈主权一揽子计划
+2026-06-05 15:32:32 [INFO] process_news: [47/48] 已处理: SpaceX修订文件暗示与特斯拉合并
+2026-06-05 15:32:33 [INFO] process_news: [48/48] 已处理: Bedrock发布新控制台优化API
+2026-06-05 15:32:33 [INFO] process_news: 结构化处理完成: 48/48 条成功
+2026-06-05 15:32:33 [INFO] process_news: 去重：移除 1 篇重复新闻
+2026-06-05 15:32:39 [INFO] analyze_trend: 趋势分析完成
+2026-06-05 15:32:39 [INFO] generate_files: CSV 日报已生成: AI资讯日报_20260605.csv (47 条)
+2026-06-05 15:32:39 [INFO] generate_files: HTML 趋势报告已生成: AI趋势报告_20260605.html
+2026-06-05 15:33:22 [INFO] send_email: 邮件发送成功: 2331074558@qq.com -> 2331074558@qq.com
+2026-06-05 15:33:22 [INFO] __main__: AI 资讯 Pipeline 执行完成
+2026-06-05 15:33:22 [INFO] __main__: ============================================================
+2026-06-05 15:41:06 [INFO] __main__: AI 资讯 Pipeline 启动
+2026-06-05 15:41:06 [INFO] __main__: ============================================================
+2026-06-05 15:41:06 [INFO] __main__: AI 资讯 Pipeline 开始执行 - 2026-06-05T15:41:06.534535
+2026-06-05 15:41:07 [INFO] fetch_news: 成功拉取 50 篇新闻
+2026-06-05 15:41:08 [INFO] process_news: [1/50] 已处理: 日经指数因AI抛售从历史高点回落
+2026-06-05 15:41:10 [INFO] process_news: [2/50] 已处理: Hermes MCP网关1.0.1发布
+2026-06-05 15:41:12 [INFO] process_news: [3/50] 已处理: 反馈工具2.6.6更新
+2026-06-05 15:41:14 [INFO] process_news: [4/50] 已处理: 英国议员起诉xAI，Grok生成图片责任待定
+2026-06-05 15:41:15 [INFO] process_news: [5/50] 已处理: 阿塞拜疆银行推出AI助手
+2026-06-05 15:41:16 [INFO] process_news: [6/50] 已处理: 三星发布下一代Galaxy Watch健康AI功能
+2026-06-05 15:41:18 [INFO] process_news: [7/50] 已处理: AI工具包CLI 1.1.1发布
+2026-06-05 15:41:20 [INFO] process_news: [8/50] 已处理: deepstrain 0.7.0发布：终端AI智能体
+2026-06-05 15:41:22 [INFO] process_news: [9/50] 已处理: 分析师看好印度IT股战术机会
+2026-06-05 15:41:24 [INFO] process_news: [10/50] 已处理: Neo MCP 0.5.2发布：AI工程师接入编辑器
+2026-06-05 15:41:25 [INFO] process_news: [11/50] 已处理: 阿塞拜疆银行ABB推出AI语音助手
+2026-06-05 15:41:27 [INFO] process_news: [12/50] 已处理: Agent Sentinel CLI 0.8.0发布
+2026-06-05 15:41:29 [INFO] process_news: [13/50] 已处理: 台积电CEO押注AI增长
+2026-06-05 15:41:30 [INFO] process_news: [14/50] 已处理: ZFS快照远程浏览恢复工具发布
+2026-06-05 15:41:32 [INFO] process_news: [15/50] 已处理: agent-cli 0.97.2发布
+2026-06-05 15:41:33 [INFO] process_news: [16/50] 已处理: Worldcoin被低估为AI上市潮的赌注
+2026-06-05 15:41:35 [INFO] process_news: [17/50] 已处理: Hermes MCP服务器发布至PyPI
+2026-06-05 15:41:37 [INFO] process_news: [18/50] 已处理: 开源Django用户反馈与AI分析面板
+2026-06-05 15:41:39 [INFO] process_news: [19/50] 已处理: Django反馈与AI分析仪表盘发布
+2026-06-05 15:41:40 [INFO] process_news: [20/50] 已处理: Forus选Elisa平台运营芬兰储能
+2026-06-05 15:41:42 [INFO] process_news: [21/50] 已处理: 微软发布AI可穿戴徽章
+2026-06-05 15:41:44 [INFO] process_news: [22/50] 已处理: NVIDIA Cosmos VLM集成发布新版
+2026-06-05 15:41:47 [INFO] process_news: [23/50] 已处理: 苹果WWDC26重磅泄露：新Siri聊天机器人
+2026-06-05 15:41:49 [INFO] process_news: [24/50] 已处理: 达芬奇Resolve 21.0正式发布
+2026-06-05 15:41:50 [INFO] process_news: [25/50] 已处理: 柔性PCB市场规模2035年达883亿美元
+2026-06-05 15:41:52 [INFO] process_news: [26/50] 已处理: DaltonTx推出药物发现平台Dalton
+2026-06-05 15:41:53 [INFO] process_news: [27/50] 已处理: 2026年合同工费率报告：AI技术推动市场增长
+2026-06-05 15:41:55 [INFO] process_news: [28/50] 已处理: axmp智能体核心库1.2.0rc16发布
+2026-06-05 15:41:56 [INFO] process_news: [29/50] 已处理: Seektalent 0.6.15 发布
+2026-06-05 15:41:58 [INFO] process_news: [30/50] 已处理: 数字借贷平台如何风控下加速扩张
+2026-06-05 15:42:00 [INFO] process_news: [31/50] 已处理: Dipeen 0.3.1 发布
+2026-06-05 15:42:01 [INFO] process_news: [32/50] 已处理: Sarvam AI发布MCP服务器0.1.6版
+2026-06-05 15:42:03 [INFO] process_news: [33/50] 已处理: 工具箱连接器0.3.13发布
+2026-06-05 15:42:05 [INFO] process_news: [34/50] 已处理: CyberSentriq任命新CEO聚焦MSP
+2026-06-05 15:42:06 [INFO] process_news: [35/50] 已处理: 台积电CEO：AI芯片需求将超过供应
+2026-06-05 15:42:08 [INFO] process_news: [36/50] 已处理: 凌华科技加码机器人及边缘AI扩张
+2026-06-05 15:42:09 [INFO] process_news: [37/50] 已处理: ClawMetry: 12种AI智能体追踪
+2026-06-05 15:42:11 [INFO] process_news: [38/50] 已处理: Amazfit T-Rex 3智能手表降价15%
+2026-06-05 15:42:12 [INFO] process_news: [39/50] 已处理: ASIP与SporTech合作助力体育人才
+2026-06-05 15:42:14 [INFO] process_news: [40/50] 已处理: 大麻是否应重新刑事化？
+2026-06-05 15:42:15 [INFO] process_news: [41/50] 已处理: 纳亚拉能源完成瓦迪纳尔炼油厂检修
+2026-06-05 15:42:17 [INFO] process_news: [42/50] 已处理: Qd-Evolve 0.1.13发布：多智能体框架
+2026-06-05 15:42:18 [INFO] process_news: [43/50] 已处理: Pipecat对话流管理工具发布
+2026-06-05 15:42:20 [INFO] process_news: [44/50] 已处理: trustnotch-mcp 0.1.0发布
+2026-06-05 15:42:22 [INFO] process_news: [45/50] 已处理: AI智能体安全CLI工具0.7.5发布
+2026-06-05 15:42:23 [INFO] process_news: [46/50] 已处理: 8传感器智能秤可测45项健康指标
+2026-06-05 15:42:24 [INFO] process_news: [47/50] 已处理: 最新AI聊天时粗暴打断用户引发心理健康担忧
+2026-06-05 15:42:26 [INFO] process_news: [48/50] 已处理: eGifter推出AI礼品卡安全盾
+2026-06-05 15:42:27 [INFO] process_news: [49/50] 已处理: 安杜里尔与台湾签署无人机MOU
+2026-06-05 15:42:29 [INFO] process_news: [50/50] 已处理: StarCharge在SNEC发布新方案并达成澳新合作
+2026-06-05 15:42:29 [INFO] process_news: 结构化处理完成: 50/50 条成功
+2026-06-05 15:42:29 [INFO] process_news: 去重：移除 1 篇重复新闻
+2026-06-05 15:42:35 [INFO] analyze_trend: 趋势分析完成
+2026-06-05 15:42:35 [INFO] generate_files: CSV 日报已生成: AI资讯日报_20260605.csv (49 条)
+2026-06-05 15:42:35 [INFO] generate_files: HTML 趋势报告已生成: AI趋势报告_20260605.html
+2026-06-05 15:43:18 [INFO] send_email: 邮件发送成功: 2331074558@qq.com -> 2331074558@qq.com
+2026-06-05 15:43:18 [INFO] __main__: AI 资讯 Pipeline 执行完成
+2026-06-05 15:43:18 [INFO] __main__: ============================================================
+2026-06-05 16:06:23 [INFO] __main__: AI 资讯 Pipeline 启动
+2026-06-05 16:06:23 [INFO] __main__: ============================================================
+2026-06-05 16:06:23 [INFO] __main__: AI 资讯 Pipeline 开始执行 - 2026-06-05T16:06:23.755136
+2026-06-05 16:06:28 [WARNING] fetch_news: NewsAPI 请求失败 (attempt 1/2): ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+2026-06-05 16:06:35 [INFO] fetch_news: 成功拉取 50 篇新闻
+2026-06-05 16:06:36 [INFO] process_news: [1/50] 已处理: Replicant-AI上线PyPI
+2026-06-05 16:06:38 [INFO] process_news: [2/50] 已处理: 户外午餐春日氛围布置建议
+2026-06-05 16:06:39 [INFO] process_news: [3/50] 已处理: 微软发布Majorana 2，目标2029年实用量子计算
+2026-06-05 16:06:41 [INFO] process_news: [4/50] 已处理: 三星健康AI大改版更懂你
+2026-06-05 16:06:43 [INFO] process_news: [5/50] 已处理: 阿尔特曼呼吁国会资助AI测试而非审批模型
+2026-06-05 16:06:45 [INFO] process_news: [6/50] 已处理: 智能体可观测性：加速运维而非取代工程师
+2026-06-05 16:06:47 [INFO] process_news: [7/50] 已处理: 加密经济两极化趋势分析
+2026-06-05 16:06:48 [INFO] process_news: [8/50] 已处理: WellSpan与飞利浦达成战略联盟
+2026-06-05 16:06:50 [INFO] process_news: [9/50] 已处理: WWDC26前瞻：iOS 27与AI功能
+2026-06-05 16:06:52 [INFO] process_news: [10/50] 已处理: 新型AI蠕虫能实时自我传播和适应
+2026-06-05 16:06:53 [INFO] process_news: [11/50] 已处理: NMI CEO：AI重塑收购战略
+2026-06-05 16:06:55 [INFO] process_news: [12/50] 已处理: 苹果Siri重大升级泄露
+2026-06-05 16:06:57 [INFO] process_news: [13/50] 已处理: 中国AI国内竞争白热化
+2026-06-05 16:06:59 [INFO] process_news: [14/50] 已处理: MFA项目聚焦：史蒂芬·奥斯汀州立大学
+2026-06-05 16:07:01 [INFO] process_news: [15/50] 已处理: 亚马逊在零售结账故障中受益
+2026-06-05 16:07:02 [INFO] process_news: [16/50] 已处理: 丈夫涉AI深度伪造案，妻子离婚
+2026-06-05 16:07:04 [INFO] process_news: [17/50] 已处理: 谷歌遭英国监管审查，DeepSeek融资70亿
+2026-06-05 16:07:06 [INFO] process_news: [18/50] 已处理: 导演：无需恐惧AI，它无法取代电影灵魂
+2026-06-05 16:07:08 [INFO] process_news: [19/50] 已处理: Fieldguide与Mercia合作推出AI审计平台
+2026-06-05 16:07:10 [INFO] process_news: [20/50] 已处理: WellSpan与飞利浦战略联盟
+2026-06-05 16:07:12 [INFO] process_news: [21/50] 已处理: 19.99美元课程教你正确使用Claude
+2026-06-05 16:07:14 [INFO] process_news: [22/50] 已处理: BOSGAME推VTA-439迷你PC普及本地AI
+2026-06-05 16:07:15 [INFO] process_news: [23/50] 已处理: Infrastructure AI推出革命性自主安全策略
+2026-06-05 16:07:17 [INFO] process_news: [24/50] 已处理: 111公司发布2026年Q1财报
+2026-06-05 16:07:19 [INFO] process_news: [25/50] 已处理: 《古墓丽影》新作2027年2月发布
+2026-06-05 16:07:21 [INFO] process_news: [26/50] 已处理: PyPI新增地理爬虫工具
+2026-06-05 16:07:22 [INFO] process_news: [27/50] 已处理: Gemini提前遗忘上下文
+2026-06-05 16:07:24 [INFO] process_news: [28/50] 已处理: Google Drive中Gemini可调用Gmail
+2026-06-05 16:07:26 [INFO] process_news: [29/50] 已处理: Jammi-AI v0.20.0发布
+2026-06-05 16:07:27 [INFO] process_news: [30/50] 已处理: 三星发布新一代AI健康手表功能
+2026-06-05 16:07:29 [INFO] process_news: [31/50] 已处理: Hermes MCP Server 发布1.0.3版本
+2026-06-05 16:07:31 [INFO] process_news: [32/50] 已处理: Team Group发布液态冷却SSD
+2026-06-05 16:07:32 [INFO] process_news: [33/50] 已处理: memini-ai-dev 0.7.2发布
+2026-06-05 16:07:34 [INFO] process_news: [34/50] 已处理: ARK Invest豪掷9600万美元增持谷歌
+2026-06-05 16:07:36 [INFO] process_news: [35/50] 已处理: AI记忆体工具memtomem发布0.2.4版
+2026-06-05 16:07:38 [INFO] process_news: [36/50] 已处理: Mirage AI 0.0.2发布：AI统一虚拟文件系统
+2026-06-05 16:07:39 [INFO] process_news: [37/50] 已处理: T-Mobile在印度开设全球科技中心
+2026-06-05 16:07:41 [INFO] process_news: [38/50] 已处理: Hermes MCP Server 1.0.2发布
+2026-06-05 16:07:43 [INFO] process_news: [39/50] 已处理: 语音输入视觉输出
+2026-06-05 16:07:44 [INFO] process_news: [40/50] 已处理: AI SEO机构Rankpage拓展新加坡
+2026-06-05 16:07:46 [INFO] process_news: [41/50] 已处理: NVIDIA发布Cosmos Reason VLM 0.4.
+2026-06-05 16:07:48 [INFO] process_news: [42/50] 已处理: Kuku秘密提交IPO申请，拟融资350亿卢比
+2026-06-05 16:07:50 [INFO] process_news: [43/50] 已处理: Gemma 4 12B初学者指南
+2026-06-05 16:07:51 [INFO] process_news: [44/50] 已处理: 英伟达CEO韩国电视秀示好
+2026-06-05 16:07:53 [INFO] process_news: [45/50] 已处理: CrewAI CLI 1.14.7a1发布
+2026-06-05 16:07:55 [INFO] process_news: [46/50] 已处理: CrewAI发布1.14.7开发版本
+2026-06-05 16:07:56 [INFO] process_news: [47/50] 已处理: 口コミコム参展HOTERES EXPO 2026
+2026-06-05 16:07:58 [INFO] process_news: [48/50] 已处理: biomy与10x Genomics合作推进AI虚拟细胞
+2026-06-05 16:08:00 [INFO] process_news: [49/50] 已处理: biomy入选日本经济产业省AI项目
+2026-06-05 16:08:02 [INFO] process_news: [50/50] 已处理: ChatGPT电力推荐六成有误
+2026-06-05 16:08:02 [INFO] process_news: 结构化处理完成: 50/50 条成功
+2026-06-05 16:08:02 [INFO] process_news: 去重：移除 2 篇重复新闻
+2026-06-05 16:08:08 [INFO] analyze_trend: 趋势分析完成
+2026-06-05 16:08:08 [INFO] generate_files: CSV 日报已生成: AI资讯日报_20260605.csv (48 条)
+2026-06-05 16:08:08 [INFO] generate_files: HTML 趋势报告已生成: AI趋势报告_20260605.html
+2026-06-05 16:08:51 [INFO] send_email: 邮件发送成功: 2331074558@qq.com -> 2331074558@qq.com
+2026-06-05 16:08:51 [INFO] __main__: AI 资讯 Pipeline 执行完成
+2026-06-05 16:08:51 [INFO] __main__: ============================================================
+2026-06-07 14:15:10 [INFO] __main__: Agent-Pipeline 启动（含 Agent 决策节点 + 工具调用 + ChromaDB 记忆）
+2026-06-07 14:15:10 [INFO] __main__: ============================================================
+2026-06-07 14:15:10 [INFO] __main__: Agent-Pipeline 开始执行 - 2026-06-07T14:15:10.935037
+2026-06-07 14:15:10 [INFO] __main__: [阶段 1/6] 数据采集：NewsAPI 拉取新闻
+2026-06-07 14:15:12 [INFO] fetch_news: 成功拉取 50 篇新闻
+2026-06-07 14:15:12 [INFO] __main__: [阶段 2/6] 结构化处理：LLM 提取 + 重要性评分
+2026-06-07 14:15:13 [INFO] process_news: [1/50] 已处理: LLM Kosh 2.0发布：本地AI记忆工具
+2026-06-07 14:15:15 [INFO] process_news: [2/50] 已处理: Wisent 0.11.50发布
+2026-06-07 14:15:16 [INFO] process_news: [3/50] 已处理: iOS 27通知将改为左侧滑入
+2026-06-07 14:15:18 [INFO] process_news: [4/50] 已处理: Sarvam CLI上线PyPI
+2026-06-07 14:15:19 [INFO] process_news: [5/50] 已处理: 数据分析师跨城薪资差异引热议
+2026-06-07 14:15:21 [INFO] process_news: [6/50] 已处理: 爱尔兰陷入数据中心陷阱
+2026-06-07 14:15:22 [INFO] process_news: [7/50] 已处理: 谷歌与SpaceX达成近10亿美元GPU云合同
+2026-06-07 14:15:24 [INFO] process_news: [8/50] 已处理: OpenAI推出锁定模式防注入攻击
+2026-06-07 14:15:25 [INFO] process_news: [9/50] 已处理: 标普500封堵SpaceX等AI公司快速纳入
+2026-06-07 14:15:26 [INFO] process_news: [10/50] 已处理: Uber近5亿美元投资Nuro
+2026-06-07 14:15:28 [INFO] process_news: [11/50] 已处理: 英国二手中国车推荐
+2026-06-07 14:15:29 [INFO] process_news: [12/50] 已处理: Fieldkit 0.24.0发布：集成Spark验证模式
+2026-06-07 14:15:31 [INFO] process_news: [13/50] 已处理: Meta推出AI挂坠，捕捉并处理音频
+2026-06-07 14:15:32 [INFO] process_news: [14/50] 已处理: 中国光伏企业组建太空能源联盟
+2026-06-07 14:15:33 [INFO] process_news: [15/50] 已处理: 数据主权与比特币真相
+2026-06-07 14:15:35 [INFO] process_news: [16/50] 已处理: 特朗普签署AI模型审查令
+2026-06-07 14:15:36 [INFO] process_news: [17/50] 已处理: 金属巨人的传说(2)
+2026-06-07 14:15:38 [INFO] process_news: [18/50] 已处理: PyPI新增训练负荷包
+2026-06-07 14:15:40 [INFO] process_news: [19/50] 已处理: FTIR.fun MCP服务器1.0.1发布
+2026-06-07 14:15:41 [INFO] process_news: [20/50] 已处理: 特朗普、桑德斯和奥特曼热议AI公有制
+2026-06-07 14:15:42 [INFO] process_news: [21/50] 已处理: Seerlens入驻PyPI
+2026-06-07 14:15:44 [INFO] process_news: [22/50] 已处理: Seerlens 0.2.0 发布
+2026-06-07 14:15:45 [INFO] process_news: [23/50] 已处理: 外卖骑手转型AI创业者
+2026-06-07 14:15:47 [INFO] process_news: [24/50] 已处理: CiteVahti 0.12.0发布：研究引用完整性工具
+2026-06-07 14:15:48 [INFO] process_news: [25/50] 已处理: 麦当劳在美国五地测试AI点餐系统
+2026-06-07 14:15:49 [INFO] process_news: [26/50] 已处理: FTIR光谱搜索MCP工具发布
+2026-06-07 14:15:50 [INFO] process_news: [27/50] 已处理: FTIR谱图搜索MCP库发布
+2026-06-07 14:15:52 [INFO] process_news: [28/50] 已处理: ANP2-MCP服务器发布0.2.1版
+2026-06-07 14:15:53 [INFO] process_news: [29/50] 已处理: AI无意识：姜泰德观点
+2026-06-07 14:15:54 [INFO] process_news: [30/50] 已处理: AI蠕虫实现自适应传播
+2026-06-07 14:15:56 [INFO] process_news: [31/50] 已处理: WTO：全球商品贸易韧性犹存
+2026-06-07 14:15:57 [INFO] process_news: [32/50] 已处理: ChatGPT推荐避暑小众地
+2026-06-07 14:15:58 [INFO] process_news: [33/50] 已处理: AI编码代理管理工具niyam登陆PyPI
+2026-06-07 14:16:00 [INFO] process_news: [34/50] 已处理: 日本计划重建核反应堆应对电力需求增长
+2026-06-07 14:16:01 [INFO] process_news: [35/50] 已处理: AI公共所有权引跨党派共识
+2026-06-07 14:16:03 [INFO] process_news: [36/50] 已处理: CiteVahti 0.11.1 发布
+2026-06-07 14:16:04 [INFO] process_news: [37/50] 已处理: wisent 0.11.49发布
+2026-06-07 14:16:05 [INFO] process_news: [38/50] 已处理: JupyterLab数据代理0.2.0发布
+2026-06-07 14:16:07 [INFO] process_news: [39/50] 已处理: AI系统本地优先运行时治理层更新
+2026-06-07 14:16:08 [INFO] process_news: [40/50] 已处理: DaVinci Resolve 21发布：新增照片编辑与AI
+2026-06-07 14:16:09 [INFO] process_news: [41/50] 已处理: Build AI CLI 0.3.86版本发布
+2026-06-07 14:16:10 [INFO] process_news: [42/50] 已处理: Termmind 2.0终端AI助手发布
+2026-06-07 14:16:12 [INFO] process_news: [43/50] 已处理: AI代理安全套件更新
+2026-06-07 14:16:13 [INFO] process_news: [44/50] 已处理: 中日板山第5号本垒打
+2026-06-07 14:16:14 [INFO] process_news: [45/50] 已处理: Rapid-MLX 0.6.77发布
+2026-06-07 14:16:15 [INFO] process_news: [46/50] 已处理: AMD欲借Radeon复刻Ryzen成功，承认仍需数代
+2026-06-07 14:16:17 [INFO] process_news: [47/50] 已处理: AI终端助手termmind登陆PyPI
+2026-06-07 14:16:18 [INFO] process_news: [48/50] 已处理: CodeLoom 0.1.6发布：本地优先代码图谱工具
+2026-06-07 14:16:19 [INFO] process_news: [49/50] 已处理: 印度AI深度伪造产业肆虐女性
+2026-06-07 14:16:21 [INFO] process_news: [50/50] 已处理: Decepticon 1.1.7发布
+2026-06-07 14:16:21 [INFO] process_news: 结构化处理完成: 50/50 条成功
+2026-06-07 14:16:21 [INFO] process_news: 去重：移除 1 篇重复新闻
+2026-06-07 14:16:21 [INFO] __main__: [阶段 3/6] Agent 决策：重要性评估 → 工具调用 → 深度分析 + 记忆检索
+2026-06-07 14:16:21 [INFO] agent: Agent 决策开始，共 49 条新闻
+2026-06-07 14:16:21 [INFO] agent: [Agent 决策] 评分 5，触发搜索: 谷歌与SpaceX达成近10亿美元GPU云合同
+2026-06-07 14:16:21 [INFO] primp: response: https://www.bing.com/search?q=%E8%B0%B7%E6%AD%8C%E4%B8%8ESpaceX%E8%BE%BE%E6%88%90%E8%BF%9110%E4%BA%BF%E7%BE%8E%E5%85%83GPU%E4%BA%91%E5%90%88%E5%90%8C 200
+2026-06-07 14:16:21 [INFO] tools: 搜索工具返回 0 条结果: 谷歌与SpaceX达成近10亿美元GPU云合同
+2026-06-07 14:16:21 [INFO] agent: [Agent 决策] 评分 4，触发搜索: 标普500封堵SpaceX等AI公司快速纳入
+2026-06-07 14:16:22 [INFO] primp: response: https://www.bing.com/search?q=%E6%A0%87%E6%99%AE500%E5%B0%81%E5%A0%B5SpaceX%E7%AD%89AI%E5%85%AC%E5%8F%B8%E5%BF%AB%E9%80%9F%E7%BA%B3%E5%85%A5 200
+2026-06-07 14:16:22 [INFO] tools: 搜索工具返回 3 条结果: 标普500封堵SpaceX等AI公司快速纳入
+2026-06-07 14:16:24 [INFO] agent: [Agent] 深度分析完成: 标普500封堵SpaceX等AI公司快速纳入
+2026-06-07 14:16:24 [INFO] agent: [Agent 决策] 评分 4，触发搜索: Uber近5亿美元投资Nuro
+2026-06-07 14:16:25 [INFO] primp: response: https://www.bing.com/search?q=Uber%E8%BF%915%E4%BA%BF%E7%BE%8E%E5%85%83%E6%8A%95%E8%B5%84Nuro 200
+2026-06-07 14:16:25 [INFO] tools: 搜索工具返回 0 条结果: Uber近5亿美元投资Nuro
+2026-06-07 14:16:25 [INFO] agent: [Agent 决策] 评分 4，触发搜索: 中国光伏企业组建太空能源联盟
+2026-06-07 14:16:25 [INFO] primp: response: https://www.bing.com/search?q=%E4%B8%AD%E5%9B%BD%E5%85%89%E4%BC%8F%E4%BC%81%E4%B8%9A%E7%BB%84%E5%BB%BA%E5%A4%AA%E7%A9%BA%E8%83%BD%E6%BA%90%E8%81%94%E7%9B%9F 200
+2026-06-07 14:16:25 [INFO] tools: 搜索工具返回 3 条结果: 中国光伏企业组建太空能源联盟
+2026-06-07 14:16:27 [INFO] agent: [Agent] 深度分析完成: 中国光伏企业组建太空能源联盟
+2026-06-07 14:16:27 [INFO] agent: [Agent 决策] 评分 5，触发搜索: 特朗普签署AI模型审查令
+2026-06-07 14:16:28 [INFO] primp: response: https://www.bing.com/search?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E7%BD%B2AI%E6%A8%A1%E5%9E%8B%E5%AE%A1%E6%9F%A5%E4%BB%A4 200
+2026-06-07 14:16:28 [INFO] tools: 搜索工具返回 0 条结果: 特朗普签署AI模型审查令
+2026-06-07 14:16:28 [INFO] agent: [Agent 决策] 评分 4，触发搜索: 特朗普、桑德斯和奥特曼热议AI公有制
+2026-06-07 14:16:29 [INFO] primp: response: https://www.bing.com/search?q=%E7%89%B9%E6%9C%97%E6%99%AE%E3%80%81%E6%A1%91%E5%BE%B7%E6%96%AF%E5%92%8C%E5%A5%A5%E7%89%B9%E6%9B%BC%E7%83%AD%E8%AE%AEAI%E5%85%AC%E6%9C%89%E5%88%B6 200
+2026-06-07 14:16:29 [INFO] tools: 搜索工具返回 3 条结果: 特朗普、桑德斯和奥特曼热议AI公有制
+2026-06-07 14:16:31 [INFO] agent: [Agent] 深度分析完成: 特朗普、桑德斯和奥特曼热议AI公有制
+2026-06-07 14:16:31 [INFO] agent: [Agent 决策] 评分 4，触发搜索: AI蠕虫实现自适应传播
+2026-06-07 14:16:32 [INFO] primp: response: https://www.bing.com/search?q=AI%E8%A0%95%E8%99%AB%E5%AE%9E%E7%8E%B0%E8%87%AA%E9%80%82%E5%BA%94%E4%BC%A0%E6%92%AD 200
+2026-06-07 14:16:32 [INFO] tools: 搜索工具返回 3 条结果: AI蠕虫实现自适应传播
+2026-06-07 14:16:33 [INFO] agent: [Agent] 深度分析完成: AI蠕虫实现自适应传播
+2026-06-07 14:16:33 [INFO] agent: [Agent 决策] 评分 4，触发搜索: AI公共所有权引跨党派共识1
+2026-06-07 14:16:34 [INFO] primp: response: https://www.bing.com/search?q=AI%E5%85%AC%E5%85%B1%E6%89%80%E6%9C%89%E6%9D%83%E5%BC%95%E8%B7%A8%E5%85%9A%E6%B4%BE%E5%85%B1%E8%AF%86 200
+2026-06-07 14:16:34 [INFO] tools: 搜索工具返回 0 条结果: AI公共所有权引跨党派共识
+2026-06-07 14:16:34 [INFO] agent: [Agent 决策] 评分 4，触发搜索: 印度AI深度伪造产业肆虐女性
+2026-06-07 14:16:35 [INFO] primp: response: https://www.bing.com/search?q=%E5%8D%B0%E5%BA%A6AI%E6%B7%B1%E5%BA%A6%E4%BC%AA%E9%80%A0%E4%BA%A7%E4%B8%9A%E8%82%86%E8%99%90%E5%A5%B3%E6%80%A7 200
+2026-06-07 14:16:35 [INFO] tools: 搜索工具返回 3 条结果: 印度AI深度伪造产业肆虐女性
+2026-06-07 14:16:37 [INFO] agent: [Agent] 深度分析完成: 印度AI深度伪造产业肆虐女性
+2026-06-07 14:16:37 [INFO] agent: Agent 决策完成: 9 条高分新闻触发深度分析
+2026-06-07 14:16:37 [INFO] __main__: [阶段 4/6] 趋势分析：LLM 综合分析（含话题趋势）
+2026-06-07 14:16:44 [INFO] analyze_trend: 趋势分析完成
+2026-06-07 14:16:44 [INFO] __main__: [阶段 5/6] 报告生成：CSV + HTML
+2026-06-07 14:16:44 [INFO] generate_files: CSV 日报已生成: AI资讯日报_20260607.csv (49 条)
+2026-06-07 14:16:44 [INFO] generate_files: HTML 趋势报告已生成: AI趋势报告_20260607.html
+2026-06-07 14:16:44 [INFO] __main__: [阶段 6/6] 邮件分发 + 记忆存储
+2026-06-07 14:17:27 [INFO] send_email: 邮件发送成功: 2331074558@qq.com -> 2331074558@qq.com
+2026-06-07 14:17:29 [INFO] httpx: HTTP Request: GET https://chroma-onnx-models.s3.amazonaws.com/all-MiniLM-L6-v2/onnx.tar.gz "HTTP/1.1 200 OK"
+2026-06-07 14:17:37 [INFO] memory: 记忆存储完成: 2026-06-07, 49 条记录
+2026-06-07 14:17:37 [INFO] __main__: Agent-Pipeline 执行完成 ✓
+2026-06-07 14:17:37 [INFO] __main__: ============================================================
